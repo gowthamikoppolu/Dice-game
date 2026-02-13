@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dice Battle Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-container">
+
+        <h1>🎲 Dice Battle</h1>
+
+        <div class="players">
+
+            <div class="player active" id="player1">
+                <h2>Player 1</h2>
+                <p class="score" id="score1">0</p>
+                <div class="dice" id="dice1">🎲</div>
+            </div>
+
+            <div class="player" id="player2">
+                <h2>Player 2</h2>
+                <p class="score" id="score2">0</p>
+                <div class="dice" id="dice2">🎲</div>
+            </div>
+
+        </div>
+
+        <button onclick="rollDice()">Roll Dice</button>
+        <button class="new-btn" onclick="newGame()">New Game</button>
+
+        <h2 id="status">Player 1 Turn</h2>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
